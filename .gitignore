@@ -1,0 +1,13 @@
+# Local secrets & Firebase credentials
+.env
+.env.*
+.secrets/
+js/firebase-config.js
+
+# Local server runtime database
+.data/
+
+# Dependencies & OS files
+node_modules/
+.DS_Store
+Thumbs.db
